@@ -1,5 +1,3 @@
-# Welcome to my TIL wiki!
-
 ## Algorithm
 [문제풀이/해석 블로그 링크](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)  
 
