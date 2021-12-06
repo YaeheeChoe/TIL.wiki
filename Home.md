@@ -1,3 +1,5 @@
+## Python
+[부스트캠프 프리코스 강의 들은거 정리](https://github.com/YaeheeChoe/TIL/tree/main/Data/bc_precourse/python)
 ## Algorithm
 알고리즘 공부내용은 블로그에 올립니다  [링크](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)  
 
