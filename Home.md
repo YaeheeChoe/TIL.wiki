@@ -1,5 +1,5 @@
 ## Algorithm
-[문제풀이/해석 블로그 링크](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)  
+알고리즘 공부내용은 블로그에 올립니다  [링크](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)  
 
 ## Javascript
 [자바스크립트 문장 끝에 세미콜론 쓰세요?](https://yaehee.notion.site/d49b36201b0a48a0b5093a1a5d6229a6)  
