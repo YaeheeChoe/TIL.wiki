@@ -1,7 +1,7 @@
 ## Python
 [부스트캠프 프리코스 강의 들은거 정리](https://github.com/YaeheeChoe/TIL/tree/main/Data/bc_precourse/python)
 ## Algorithm
-[저장소](https://github.com/YaeheeChoe/TIL/tree/main/Algorithm)
+[저장소](https://github.com/YaeheeChoe/TIL/tree/main/Algorithm)  
 풀이는 [여기](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)에 올립니다  
 
 ## Javascript
