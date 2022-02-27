@@ -1,5 +1,5 @@
-## Debugging
-[내가 저지른 버그들](https://github.com/YaeheeChoe/TIL/tree/main/Mistakes)  
+## Daily
+[오늘 배운 내용 기록](https://github.com/YaeheeChoe/TIL/tree/main/Daily)  
 ## Algorithm
 [저장소](https://github.com/YaeheeChoe/TIL/tree/main/Algorithm)  
 풀이는 [여기](https://yaehee.notion.site/44a75ff92bef4f04994cfd60bce9ca11?v=4b12b64297994c21ba7d013027635748)에 올립니다  
