@@ -9,6 +9,7 @@
 [js Array 특징](https://yaehee.notion.site/js-Array-1286e0c038d44bd98c9cf169cafe6444)  
 [Call by sharing, Javascript의 평가전략.](https://yaehee.notion.site/Call-by-sharing-Javascript-77b7f07b4b6d42e29a8001bfa15a82e8)
 ### React.js
+[관련 글 모음](https://github.com/YaeheeChoe/TIL/blob/main/js/React/README.md)
 [리액트를 다루는 기술](https://github.com/YaeheeChoe/TIL/tree/main/js/React/DealingWithReact)
 ### with HTML Canvas
 [Javascript TextAnimation 만들기](https://yaehee.notion.site/Javascript-a09be584971345b8b7789f8ae3c7c30b)  
